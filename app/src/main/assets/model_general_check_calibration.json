@@ -1,0 +1,11 @@
+{
+  "temperature": 1.0662747621536255,
+  "preprocessing": "imagenet",
+  "output": "logits",
+  "input_size": 260,
+  "malignant_labels": [
+    "SkinCancer",
+    "Actinic_Keratosis"
+  ],
+  "malignant_threshold": 0.07
+}
