@@ -28,14 +28,14 @@ DermAI only names a condition when the model is confident enough. Otherwise it s
 | Model | Names a condition on | Named answers that are right |
 |---|---|---|
 | Skin condition check | 73% of test photos | **84.5%** |
-| Mole check (ISIC test) | | **81.9%** |
+| Mole check (ISIC test) | not measured | **81.9%** |
 
 ### 3. Does it work across skin tones?
 
 Both models were tested on Fitzpatrick17k photos of all skin types (I to VI), none seen in training.
 
 - **Mole check:** the safety rule sends skin cancers to a doctor at a similar rate on every skin type (I-II **82.4%**, III-IV **87.2%**, V-VI **88.3%**). On darker skin it names a condition less often and refers more photos, which is the safer direction.
-- **Skin condition check:** the first version did much worse on the darkest skin types. Adding Fitzpatrick17k to training closed that gap, and the current model now does as well on skin types V-VI as on lighter skin.
+- **Skin condition check:** the first version did much worse on the darkest skin types. Adding Fitzpatrick17k to training closed that gap. Accuracy on unseen Fitzpatrick17k photos: I-II **61.6%**, III-IV **76.3%**, V-VI **76.8%**.
 
 ### 4. Overall accuracy
 
