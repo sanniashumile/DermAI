@@ -1,6 +1,0 @@
-{
-  "temperature": 0.8014507293701172,
-  "preprocessing": "imagenet",
-  "output": "logits",
-  "input_size": 224
-}
