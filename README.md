@@ -4,12 +4,6 @@ An Android app for skin screening, built with Kotlin and Jetpack Compose. DermAI
 
 > DermAI is for education and early screening. It does not replace a dermatologist.
 
-<p align="center">
-<img src="images/home.jpg" width="190" alt="Home screen">&nbsp;
-<img src="images/mole_result.jpg" width="190" alt="Mole check result">&nbsp;
-<img src="images/heatmap.jpg" width="190" alt="Grad-CAM heatmap">
-</p>
-
 ## How well it works
 
 All numbers come from test photos the models never saw during training (duplicates removed between training and test sets).
@@ -60,23 +54,11 @@ Both models were tested on Fitzpatrick17k photos of all skin types (I to VI), no
 - Short follow-up questions; age and body location adjust how soon to act
 - Confidence calibrated with temperature scaling; low-confidence results say "No clear answer"
 
-**The three scans**
-
-<table>
-<tr><td align="center"><img src="images/skincare_result.jpg" width="200" alt="Skin care check: acne 99%"></td><td align="center"><img src="images/condition_result.jpg" width="200" alt="Skin condition: psoriasis 80%"></td><td align="center"><img src="images/mole_result.jpg" width="200" alt="Mole check: result with confidence"></td></tr>
-<tr><td align="center"><sub>Skin care check: acne 99%</sub></td><td align="center"><sub>Skin condition: psoriasis 80%</sub></td><td align="center"><sub>Mole check: result with confidence</sub></td></tr>
-</table>
-
 **Results**
 - What it may be, how soon to act (green, yellow, orange, red), care tips and when to see a doctor
 - **Grad-CAM heatmap** showing which parts of the photo the model relied on
 - Read aloud, and a link to find a dermatologist nearby
 - **PDF report** for a doctor with the photo, result, answers and spot history
-
-<table>
-<tr><td align="center"><img src="images/heatmap.jpg" width="260" alt="Grad-CAM: where the model looked"></td><td align="center"><img src="images/report.jpg" width="260" alt="PDF report (personal details hidden)"></td></tr>
-<tr><td align="center"><sub>Grad-CAM: where the model looked</sub></td><td align="center"><sub>PDF report (personal details hidden)</sub></td></tr>
-</table>
 
 **Follow-up**
 - **Spot tracking**: body map, re-check reminders, first and latest photo side by side with size, shape and colour change; the last photo shows faintly on the camera so a new one is taken from the same distance
@@ -84,20 +66,10 @@ Both models were tested on Fitzpatrick17k photos of all skin types (I to VI), no
 - **Daily skin care routine** built from a skin care result (general steps only, no brands or medicines)
 - **Sun card** with today's UV index and sunscreen advice
 
-<table>
-<tr><td align="center"><img src="images/tracking.jpg" width="200" alt="First and latest photo side by side"></td><td align="center"><img src="images/spots.jpg" width="200" alt="Body map of tracked spots"></td></tr>
-<tr><td align="center"><sub>First and latest photo side by side</sub></td><td align="center"><sub>Body map of tracked spots</sub></td></tr>
-</table>
-
 **Help and settings**
 - App guide on first launches, intro pages, and **Questions and answers** (fixed, checked answers instead of an AI chatbot)
 - **Learn**: every condition the app knows, in English and Urdu, with search
 - English and Urdu throughout; light, dark or system mode; five colour themes
-
-<table>
-<tr><td align="center"><img src="images/settings.jpg" width="200" alt="English / Urdu, modes and colour themes"></td></tr>
-<tr><td align="center"><sub>English / Urdu, modes and colour themes</sub></td></tr>
-</table>
 
 **Privacy**
 - All analysis on the device with LiteRT; the internet is used only for the UV index and for opening a map
