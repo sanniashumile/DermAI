@@ -90,7 +90,7 @@ Both models were tested on Fitzpatrick17k photos of all skin types (I to VI), no
 2. Open the project in Android Studio (JDK 17, Kotlin 2.2+, AGP 8.13+)
 3. Let Gradle sync finish
 4. Run on a device or emulator (minimum SDK 26)
-
+NOTE:Model files are not included. They are available on request
 ## Disclaimer
 
 DermAI is for education and early screening. It is not a medical diagnosis and does not replace a dermatologist. See a qualified dermatologist for any spot or skin condition that worries you, whatever the app says.
